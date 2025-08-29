@@ -1,0 +1,89 @@
+name: nuuance
+description: "Une application Flutter bien structurée suivant les principes de Clean Architecture."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.1.0
+  
+  # Architecture & State Management
+  provider: ^6.1.2
+  get_it: ^8.0.3
+  equatable: ^2.0.5
+  
+  # Network & Data
+  dio: ^5.4.1
+  http: ^1.2.1
+  shared_preferences: ^2.5.3
+  
+  # Utils
+  intl: ^0.20.2
+  logger: ^2.0.2+1
+  url_launcher: ^6.2.5
+  table_calendar: ^3.1.3
+  date_picker_timeline: ^1.2.6
+  
+  # Media & Camera
+  image_picker: ^1.0.7  # Version stable pour la capture d'images
+  google_mlkit_barcode_scanning: ^0.13.0  # Version stable pour le scan de codes-barres
+  cached_network_image: ^3.3.1  # Pour le cache des images
+  image: ^4.1.7  # Pour le traitement d'image
+  
+  # Permissions & Files
+  permission_handler: ^11.3.0  # Pour la gestion des permissions
+  path_provider: ^2.1.2  # Pour l'accès aux répertoires système
+  path: ^1.8.3  # Pour la gestion des chemins de fichiers
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.3.10 # Ajout du package pour le splash screen
+
+  flutter_launcher_icons:
+    ^0.13.1 # Ajout du package pour les icônes de lancement
+  
+  # Testing
+  mockito: ^5.4.4
+  build_runner: ^2.4.8
+  test: ^1.24.9
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo/logo.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
+flutter_native_splash:
+  background_image: "assets/logo/logo.png"
+  image: "assets/logo/logo.png"
+  android: true
+  ios: true
+  color: "#FFFFFF" # Couleur de fond du splash screen, à adapter si besoin
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/logo/
+  
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter-V.ttf
